@@ -1,0 +1,39 @@
+{
+  "surveillance_system": {
+    "anomaly_threshold": 0.7,
+    "detection_interval": 1,
+    "save_output": true,
+    "output_path": "outputs",
+    "alert_cooldown": 30
+  },
+  "object_detection": {
+    "model_path": "yolov5s.pt",
+    "confidence_threshold": 0.5,
+    "nms_threshold": 0.4
+  },
+  "anomaly_detection": {
+    "loitering_threshold": 5.0,
+    "movement_threshold": 50,
+    "abandonment_threshold": 10.0,
+    "crowd_threshold": 5
+  },
+  "dashboard": {
+    "port": 8501,
+    "host": "localhost",
+    "auto_reload": true
+  },
+  "synthetic_generator": {
+    "latent_dim": 100,
+    "batch_size": 16,
+    "num_epochs": 100,
+    "learning_rate": 0.0002,
+    "beta1": 0.5,
+    "output_dir": "synthetic_data"
+  },
+  "logging": {
+    "level": "INFO",
+    "file": "surveillance.log",
+    "max_size": "10MB",
+    "backup_count": 5
+  }
+}

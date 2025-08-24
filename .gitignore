@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Project specific
+outputs/
+data/
+models/*.pt
+models/*.pth
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.log
+*.json
+!config.json
+!requirements.txt
+!README.md
+!AVENUE_DATASET_README.md
+!PROJECT_DOCUMENTATION.md
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pt
+
+# TensorFlow
+*.pb
+*.h5
+*.ckpt
+
+# MLflow
+mlruns/
+
+# Weights & Biases
+wandb/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
